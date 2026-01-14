@@ -1,5 +1,5 @@
 # 👋 Hi, I'm Alok Kumar  
-**Cybersecurity Professional** | SOC Analyst | VAPT Researcher | Ethical Hacker  
+**Security Researcher | VAPT & Splunk Labs | Open to Fresher Roles**
 
 🔭 Currently working on:  
 - Splunk SIEM & Incident Response  
